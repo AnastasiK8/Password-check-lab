@@ -131,7 +131,7 @@ classDiagram
 | `pipe` | 11 |
 | `pressure_reading` | 7200 |
 
-Посилання на успішний запуск конвеєра `pr7-db`: 
+Посилання на успішний запуск конвеєра `pr7-db`: https://github.com/AnastasiK8/Password-check-lab/actions/runs/47648435859
 
 ## 5. Запити варіанта
 
